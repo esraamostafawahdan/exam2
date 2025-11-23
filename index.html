@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/start.css">
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+    <!-- <link rel="stylesheet" href="./css/style.css"> -->
+
+</head>
+
+<body class="bg-black">
+
+<div id="mySidenav" class="sidenav d-flex flex-column justify-content-between">
+  <div>
+    <a href="#" id="SearchA" >Search</a>
+  <a href="#" id="CategoriesA" >Categories</a>
+  <a href="#" id="AreaA" >Area</a>
+  <a href="#" id="IngredientsA" >Ingredients</a>
+  <a href="#" id="ContactA" >Contact Us</a>
+  </div>
+
+<div>
+    <div class="d-flex gap-2 text-white px-1">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-solid fa-globe"></i>
+    </div>
+      <p class="px-1 text-white mt-1">Copyright Â© 2019 All Rights
+Reserved.</p>
+</div>
+</div>
+
+<!-- Use any element to open the sidenav -->
+ <div class="navvv bg-white d-flex align-items-center justify-content-center p-3 " >
+    
+<span onclick="openNav()" id="openicon" ><i class="fa-solid fa-bars fs-3"></i></span>
+<a href="javascript:void(0)" class="closebtn text-decoration-none text-black d-none" onclick="closeNav()">&times;</a>
+ </div>
+
+<!-- Add all page content inside this div if you want the side nav to push page content to the right (not used if you only want the sidenav to sit on top of the page -->
+<div id="main ">
+  
+</div>
+
+
+
+
+    <!-- start -->
+    <section class="bg-black  p-5 " id="start">
+        <div class="container">
+            <div class="row g-4" id="startData">
+                <div class="loader-screen">
+                    <span class="loader"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-black  p-5 text-white d-none vh-100" id="section2">
+        <div class="container">
+            <div class="row" id="detailss">
+               
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- search -->
+    <section class="bg-black vh-100  p-5 d-none" id="searchSection" >
+    <div class="container">
+        <div class="row mb-5">
+            <div class="col-md-6">
+                <div class="searchName">
+                        <input type="text"  id="searchName" oninput="searchByName(this.value)" class="form-control bg-transparent" placeholder="Search By Name" >
+                    </div>
+            </div>
+              <div class="col-md-6">
+                <div class="searchFirstName">
+                        <input type="text"  id="searchFirstName" oninput="searchByLetter(this.value)" class="form-control bg-transparent" placeholder="Search By First Letter" >
+                    </div>
+            </div>
+        </div>
+        <div class="row g-3 " id="rowSearch"></div>
+    </div>
+
+ </section>
+
+ <section class="bg-black  p-5 text-white d-none vh-100 d-none" id="searchSec2">
+        <div class="container">
+            <div class="row" id="rowSearch2">
+               <!-- <div class="loader-screen">
+                    <span class="loader"></span>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+
+ <!-- cat -->
+  <section class="bg-black p-5 d-none" id="catSec">
+    <div class="container">
+        <div class="row g-3" id="rowCat">
+            <!-- <div class="loader-screen">
+                    <span class="loader"></span>
+                </div> -->
+        </div>
+    </div>
+     
+  </section>
+
+    <section class="bg-black  p-5 d-none" id="catSec2">
+        <div class="container">
+            <div class="row g-4" id="catData2">
+                <div class="loader-screen">
+                    <span class="loader"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+ <section class="bg-black  p-5 text-white d-none vh-100 d-none" id="catSec3">
+        <div class="container">
+            <div class="row" id="rowCat3">
+               <!-- <div class="loader-screen">
+                    <span class="loader"></span>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- area -->
+     <section class="bg-black p-5 d-none " id="areaSec">
+    <div class="container">
+        <div class="row g-3" id="rowArea">
+            <!-- <div class="loader-screen">
+                    <span class="loader"></span>
+                </div> -->
+
+        </div>
+    </div>
+     
+  </section>
+
+   <section class="bg-black  p-5 d-none" id="areaSec2">
+        <div class="container">
+            <div class="row g-4" id="areaData2">
+                <div class="loader-screen">
+                    <span class="loader"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-black  p-5 text-white d-none vh-100 d-none" id="areaSec3">
+        <div class="container">
+            <div class="row" id="rowarea3">
+               <!-- <div class="loader-screen">
+                    <span class="loader"></span>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- integration -->
+
+ <section class="bg-black p-5 d-none  " id="intSec">
+    <div class="container">
+        <div class="row g-3" id="rowInt">
+            <!-- <div class="loader-screen">
+                    <span class="loader"></span>
+                </div> -->
+             
+
+        </div>
+    </div>
+     
+  </section>
+<section class="bg-black  p-5 d-none" id="intSec2">
+        <div class="container">
+            <div class="row g-4" id="intData2">
+                <div class="loader-screen">
+                    <span class="loader"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- contact us -->
+    <section class="bg-black vh-100  d-flex align-items-center justify-content-center d-none" id="contactSec">
+        <div class="container w-75">
+           <div class="row g-3  ">
+         <div class="col-md-12">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="inputName">
+                        <input type="text" oninput="valForm(this)" id="inputName" class="form-control  bg-white" placeholder="Enter Your Name" >
+                    </div>
+                    </div>
+                    <div class="col-md-6">
+                    <div class="inputEmail">
+                        <input type="emai" oninput="valForm(this)" id="inputEmail" class="form-control  bg-white" placeholder="Enter Your Email" >
+                    </div>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-12">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="inputPhone">
+                        <input type="tel" oninput="valForm(this)" id="inputPhone" class="form-control  bg-white" placeholder="Enter Your Phone" >
+                    </div>
+                    </div>
+                    <div class="col-md-6">
+                    <div class="inputAge">
+                        <input type="numb" oninput="valForm(this)" id="inputAge" class="form-control  bg-white" placeholder="Enter Your Age" >
+                    </div>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-12">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="inputPassword">
+                        <input type="password" oninput="valForm(this)" id="inputPassword" class="form-control  bg-white" placeholder="Enter Your Password" >
+                    </div>
+                    </div>
+                    <div class="col-md-6">
+                    <div class="inputRePassword">
+                        <input type="password" oninput="valForm(this)" id="inputRePassword" class="form-control  bg-white" placeholder="Repassword ">
+                    </div>
+                    </div>
+                </div>
+            </div>
+           <div class="d-flex align-items-center justify-content-center">
+             <button class="btn btn-outline-danger  "type="Submit"
+             id="btnSubmit" disabled>Submit</button>
+           </div>
+         </div>
+           </div>
+        </div>
+     </section>
+
+
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/start.js"></script>
+
+    <script src="./js/search.js"></script>
+    <script src="./js/cat.js"></script>
+    <script src="./js/area.js"></script>
+    <script src="./js/integr.js"></script>
+    <script src="./js/contact.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
